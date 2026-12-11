@@ -3,19 +3,19 @@
   --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-body-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-  /* Fluid Type Scale */
-  --font-hero: clamp(2.5rem, 6vw, 7rem);
-  --font-hero-sub: clamp(1.125rem, 1.4vw, 1.5rem);
-  --font-section: clamp(1.9rem, 4vw, 4.25rem);
-  --font-about: clamp(1.125rem, 1.4vw, 1.5rem);
-  --font-project: clamp(1.5rem, 2.2vw, 2.125rem);
-  --font-project-desc: clamp(1.0625rem, 1.25vw, 1.3125rem);
-  --font-tech: clamp(1.0625rem, 1.25vw, 1.3125rem);
-  --font-subheading: clamp(1.125rem, 1.5vw, 1.4rem);
-  --font-body: clamp(1.0625rem, 1.2vw, 1.25rem);
-  --font-nav: clamp(0.9375rem, 1.05vw, 1.125rem);
-  --font-small: clamp(0.8125rem, 0.95vw, 0.9375rem);
-  --font-footer: clamp(0.875rem, 0.98vw, 1rem);
+  /* Controlled Fluid Type Scale */
+  --font-hero: clamp(2.375rem, 4.5vw, 5rem);
+  --font-hero-sub: clamp(1rem, 1.15vw, 1.25rem);
+  --font-section: clamp(1.875rem, 3vw, 3.375rem);
+  --font-about: clamp(1rem, 1.15vw, 1.25rem);
+  --font-project: clamp(1.4375rem, 1.9vw, 2rem);
+  --font-project-desc: clamp(1rem, 1.05vw, 1.125rem);
+  --font-tech: clamp(1rem, 1.05vw, 1.125rem);
+  --font-subheading: clamp(1.0625rem, 1.3vw, 1.25rem);
+  --font-body: clamp(1rem, 1.1vw, 1.1875rem);
+  --font-nav: clamp(0.875rem, 0.95vw, 1rem);
+  --font-small: clamp(0.8125rem, 0.9vw, 0.9375rem);
+  --font-footer: clamp(0.875rem, 0.95vw, 1rem);
 
   /* Content Container & Spacing */
   --gutter: clamp(24px, 5vw, 96px);
